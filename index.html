@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Flashcard Quiz App</h1>
+        <p class="subtitle">Learn something new every day!</p>
+
+        <div class="card">
+            <h2 id="question">What is Python?</h2>
+            <p id="answer" class="hidden">
+                Python is a high-level programming language.
+            </p>
+            <button id="showBtn">Show Answer</button>
+        </div>
+
+        <div class="navigation">
+            <button id="prevBtn">Previous</button>
+            <span id="counter">1 / 3</span>
+            <button id="nextBtn">Next</button>
+        </div>
+
+        <div class="add-section">
+            <h2>Add New Flashcard</h2>
+            <div class="manage-buttons">
+    <button id="editBtn">Edit Flashcard</button>
+    <button id="deleteBtn">Delete Flashcard</button>
+</div>
+            <input type="text" id="newQuestion"
+                   placeholder="Enter your question">
+
+            <input type="text" id="newAnswer"
+                   placeholder="Enter your answer">
+
+            <button id="addBtn">Add Flashcard</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
